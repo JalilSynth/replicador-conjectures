@@ -3,12 +3,18 @@
 **Conjetura:** "La hipermutación de ADN no transcrito pudo haber agotado los dinucleótidos
 TA en dos quintas partes del genoma de una diatomea" (*Psammoneis japonica*).
 
-**Criterio pre-registrado antes de correr nada:** reproducir el conteo usando solo el
+**Criterio con el que lo juzgo (escrito DESPUÉS de correr el análisis, no es un
+pre-registro):** reproducir el conteo usando solo el
 criterio publicado (ventanas de 2 kb, "cicatrizada" = TA observado por debajo del 15% del
 TA esperado por composición de bases, esperado = nT·nA/(L−1)), bajando los ensamblados
 públicos por accesión y sin mirar las cifras del catálogo durante la implementación. Se
 considera reproducido si el porcentaje de ventanas cicatrizadas cae dentro de ±3 puntos
 de lo publicado y si los controles quedan por debajo de su techo publicado.
+
+Lo que sí puedo sostener con prueba, y es más débil que un pre-registro: el script no
+contiene ninguna de las cifras publicadas, así que el conteo no se ajustó para llegar a
+ellas; y los dos genomas de control que agregué se eligieron antes de conocer su
+resultado, aunque después de ver el del genoma focal.
 
 **Código:** `scar.py` (sin dependencias; 2 s por genoma en CPU).
 

@@ -35,8 +35,14 @@ humanos (21), dogma central (3).
 
 ## Reglas que sigo
 
-1. **Pre-registro.** Antes de correr nada escribo qué criterio contaría como reproducción
-   y cuál no. Está en `conjeturas/<id>/PREREGISTRO.md`.
+1. **El criterio va antes, y se nota en el historial.** De cada conjetura se escribe qué
+   contaría como reproducción y qué no, en `conjeturas/<id>/CRITERIO.md`, **en un commit
+   anterior al del análisis**. Solo así cuenta como pre-registro: un criterio escrito
+   después de ver el resultado se pudo acomodar al resultado.
+
+   **Las cuatro primeras conjeturas de este repo no cumplen esa regla.** Sus criterios se
+   escribieron después de correr los análisis, van marcados como post hoc dentro de cada
+   archivo, y así hay que leerlos. La regla empieza a aplicarse a partir de ahí.
 2. **Implementación independiente.** El código se escribe desde la descripción del método,
    no copiando el del catálogo.
 3. **Controles propios.** Además de los controles que cita el catálogo, agrego genomas que
@@ -52,6 +58,10 @@ humanos (21), dogma central (3).
 |---|---|---|
 | [153](conjeturas/c153) | Hipermutación agotó los TA en dos quintas partes del genoma de una diatomea | **Se reproduce**: 35.65% de ventanas contra 36% publicado, y los controles que agregué dan 0.00% |
 | [177](conjeturas/c177) | El sesgo GC escalona en arreglos de repetidos de una bacteria intestinal | **Parcial**: la dirección y el orden se reproducen, la magnitud sale cerca de la mitad |
+| [65](conjeturas/c65) | Motivos RSEΦR repetidos en proteínas grandes de *Omnitrophales* | **Se reproduce exacta**: 33 copias en la proteína citada, 187 contra 14 en el resto del proteoma |
+| [178](conjeturas/c178) | Miles de proteínas se unen a palíndromos dentro de su propio gen | **Ejemplo confirmado**, afirmación principal sin tocar: el único palíndromo en gen del cóntigo empieza en el codón 83, como se publicó |
+
+Las cuatro llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
 
 ## Reproducir
 

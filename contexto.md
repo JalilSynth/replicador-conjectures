@@ -12,7 +12,10 @@
 - **Cómputo:** CPU; cada script corre en segundos. Los genomas se bajan por accesión de la
   API de NCBI Datasets y no se versionan (ver .gitignore).
 - **Estado (22 dic 2026):** triaje de las 270 hecho; conjetura 153 reproducida; conjetura
-  177 parcial. Siguiente: elegir el resto del lote de 10 a 20 y pre-registrarlas.
+  177 parcial, 65 reproducida exacta, 178 confirmada en su ejemplo con coordenada. Los
+  criterios de esas cuatro se escribieron después de correr los análisis y van marcados
+  como post hoc; de la quinta en adelante, el criterio va en su propio commit antes del
+  análisis. Siguiente: elegir y pre-registrar el resto del lote.
 - **Fuente del catálogo:** se lee de un espejo público no oficial en GitHub
   (adit-chandra/claude-conjectures) que publica `data/index.json` y una página JSON por
   conjetura. La fuente autoritativa sigue siendo el sitio de Anthropic.
