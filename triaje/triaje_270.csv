@@ -1,0 +1,271 @@
+id,seccion,titulo,estado,bloques_evidencia,afirmaciones_contables,accesiones,solo_secuencia,necesita_lecturas,necesita_espectros,url
+14,animals-and-humans,"Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes",conjecture,4,1,49,1,1,0,https://conjectures.claude.com/genome-gazing/14
+22,animals-and-humans,Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family,conjecture,4,22,40,1,1,0,https://conjectures.claude.com/genome-gazing/22
+25,animals-and-humans,The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates,conjecture,4,26,16,1,0,0,https://conjectures.claude.com/genome-gazing/25
+35,animals-and-humans,The common ancestor of sponges and cnidarians may have retained the histidine biosynthesis pathway,conjecture,4,32,68,1,1,0,https://conjectures.claude.com/genome-gazing/35
+36,animals-and-humans,Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes,conjecture,4,9,32,1,1,0,https://conjectures.claude.com/genome-gazing/36
+38,animals-and-humans,Hummingbirds may have lost both MHC class I antigen presentation and CD8 T cells,conjecture,4,24,71,1,1,0,https://conjectures.claude.com/genome-gazing/38
+79,animals-and-humans,"Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled",conjecture,4,8,37,0,1,0,https://conjectures.claude.com/genome-gazing/79
+111,animals-and-humans,Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids,conjecture,4,16,34,1,1,0,https://conjectures.claude.com/genome-gazing/111
+152,animals-and-humans,"De novo 3–4-bp duplications in human genomic hotspots may be predominantly maternal, unlike most germline mutations",conjecture,4,37,1,1,0,0,https://conjectures.claude.com/genome-gazing/152
+207,animals-and-humans,An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain,conjecture,4,15,75,0,1,0,https://conjectures.claude.com/genome-gazing/207
+220,animals-and-humans,The translated ORF cXnorep39 may be an extra retroviral gene retained by monkeys and possibly apes,conjecture,4,12,337,1,1,0,https://conjectures.claude.com/genome-gazing/220
+229,animals-and-humans,"Spadefoots and mustache toads may have lost *BRCA1*, a DNA repair gene essential in mice",conjecture,3,5,137,1,1,0,https://conjectures.claude.com/genome-gazing/229
+233,animals-and-humans,Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves,conjecture,4,8,1,1,0,0,https://conjectures.claude.com/genome-gazing/233
+235,animals-and-humans,"Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε",conjecture,4,24,112,1,1,0,https://conjectures.claude.com/genome-gazing/235
+252,animals-and-humans,Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1,conjecture,4,10,46,1,1,0,https://conjectures.claude.com/genome-gazing/252
+271,animals-and-humans,Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels,conjecture,4,17,11,1,0,0,https://conjectures.claude.com/genome-gazing/271
+273,animals-and-humans,Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals,conjecture,4,29,6,0,0,0,https://conjectures.claude.com/genome-gazing/273
+281,animals-and-humans,A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin,conjecture,4,39,5,1,0,0,https://conjectures.claude.com/genome-gazing/281
+289,animals-and-humans,"Lanternfishes and three other fish lineages may lack luteinizing hormone, the usual trigger of ovulation",conjecture,4,10,28,1,1,0,https://conjectures.claude.com/genome-gazing/289
+290,animals-and-humans,Public samples of the mouse cancer line MC38 may derive from at least four unrelated tumors,conjecture,4,63,4,0,0,0,https://conjectures.claude.com/genome-gazing/290
+292,animals-and-humans,"Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan",conjecture,4,13,3,0,0,1,https://conjectures.claude.com/genome-gazing/292
+13,cellular-complexity,Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it,conjecture,4,22,3,1,0,0,https://conjectures.claude.com/genome-gazing/13
+32,cellular-complexity,"The natural substrate of *Escherichia coli*’s second β-galactosidase, Ebg, may be galactosyl-hydroxylysine from collagen",finding,1,2,1,1,0,0,https://conjectures.claude.com/genome-gazing/32
+65,cellular-complexity,Repeated RSEΦR motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria,conjecture,4,45,2,1,0,0,https://conjectures.claude.com/genome-gazing/65
+76,cellular-complexity,Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them,conjecture,4,35,3,1,0,0,https://conjectures.claude.com/genome-gazing/76
+112,cellular-complexity,Horse gut bacteria may use distinct DNA sequences to encode near-exact fragments of host antibodies,conjecture,4,21,20,1,1,0,https://conjectures.claude.com/genome-gazing/112
+136,cellular-complexity,Some bacteria may iodinate specific tryptophan and phenylalanine residues in their proteins,conjecture,4,14,14,0,0,1,https://conjectures.claude.com/genome-gazing/136
+137,cellular-complexity,Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes,conjecture,4,43,0,0,0,0,https://conjectures.claude.com/genome-gazing/137
+139,cellular-complexity,"Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria",conjecture,4,22,1,1,0,0,https://conjectures.claude.com/genome-gazing/139
+145,cellular-complexity,Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea,conjecture,4,30,7,1,1,0,https://conjectures.claude.com/genome-gazing/145
+156,cellular-complexity,The small noncoding RNA Arisong may form a ribonucleoprotein with a ubiquitin-conjugating enzyme homolog,conjecture,4,4,24,1,1,0,https://conjectures.claude.com/genome-gazing/156
+161,cellular-complexity,"X11, an uncultured lineage from coastal mud, may branch between Asgard archaea and eukaryotes",conjecture,3,4,10,0,1,0,https://conjectures.claude.com/genome-gazing/161
+163,cellular-complexity,Bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes,conjecture,3,31,3,1,0,0,https://conjectures.claude.com/genome-gazing/163
+166,cellular-complexity,Most mosses and some hornworts may have an inflammasome-like module in which an NLR-fused caspase cleaves gasdermin,conjecture,4,32,26,1,1,0,https://conjectures.claude.com/genome-gazing/166
+170,cellular-complexity,A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins,conjecture,4,28,1,1,0,0,https://conjectures.claude.com/genome-gazing/170
+176,cellular-complexity,Some archaeal Fic proteins may bind their own promoters through a small β-sheet domain,conjecture,4,33,4,1,0,0,https://conjectures.claude.com/genome-gazing/176
+181,cellular-complexity,A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence,conjecture,4,33,15,0,1,0,https://conjectures.claude.com/genome-gazing/181
+188,cellular-complexity,"Peptide repeats in a *Bifidobacterium* protein family may pair by a one-to-one code, like DNA bases",conjecture,4,36,12,1,0,0,https://conjectures.claude.com/genome-gazing/188
+208,cellular-complexity,"Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells",conjecture,4,35,3,1,0,0,https://conjectures.claude.com/genome-gazing/208
+217,cellular-complexity,Some land-plant proteins induced by microbes may be related to bacterial SLATT anti-phage proteins,conjecture,3,16,0,0,0,0,https://conjectures.claude.com/genome-gazing/217
+219,cellular-complexity,"The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA",conjecture,3,24,32,1,1,0,https://conjectures.claude.com/genome-gazing/219
+223,cellular-complexity,A deaminase of oomycetes and diatoms may contain a relative of the prokaryotic CRISPR sensor CARF,conjecture,4,40,1,1,0,0,https://conjectures.claude.com/genome-gazing/223
+269,cellular-complexity,A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase,conjecture,4,28,13,1,0,0,https://conjectures.claude.com/genome-gazing/269
+270,cellular-complexity,A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein,conjecture,4,31,17,1,1,0,https://conjectures.claude.com/genome-gazing/270
+275,cellular-complexity,Some bacteria may use a U32 protein to bypass an O₂-requiring step of sterol synthesis,conjecture,4,32,2,1,0,0,https://conjectures.claude.com/genome-gazing/275
+278,cellular-complexity,Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA,conjecture,3,41,1,1,0,0,https://conjectures.claude.com/genome-gazing/278
+279,cellular-complexity,The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria,conjecture,4,16,2,1,0,0,https://conjectures.claude.com/genome-gazing/279
+293,cellular-complexity,Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT,conjecture,4,14,34,1,1,0,https://conjectures.claude.com/genome-gazing/293
+294,cellular-complexity,Copepod proteins with mirrored cysteine spacing may fold into exceptionally long β-hairpins held by disulfide ladders,conjecture,4,16,7,0,0,1,https://conjectures.claude.com/genome-gazing/294
+295,cellular-complexity,Membrane proteins from bacteria lacking the signal recognition particle may still need it when heterologously expressed,conjecture,4,12,14,1,0,0,https://conjectures.claude.com/genome-gazing/295
+310,cellular-complexity,A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate *Pyrosoma atlanticum*,conjecture,4,25,22,1,1,0,https://conjectures.claude.com/genome-gazing/310
+311,cellular-complexity,Contractile injection systems of some bacteria may carry an RNA polymerase as cargo,conjecture,4,3,9,1,0,0,https://conjectures.claude.com/genome-gazing/311
+315,cellular-complexity,"Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes",conjecture,4,34,0,0,0,0,https://conjectures.claude.com/genome-gazing/315
+317,cellular-complexity,Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET,conjecture,4,20,8,1,1,0,https://conjectures.claude.com/genome-gazing/317
+24,central-dogma,A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes,conjecture,6,24,36,0,1,0,https://conjectures.claude.com/genome-gazing/24
+26,central-dogma,Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L,conjecture,4,18,12,0,0,0,https://conjectures.claude.com/genome-gazing/26
+40,central-dogma,RNA editing of a green-algal endosymbiont’s mRNA may turn many stop-codon-rich transcripts into protein-coding mRNAs within marine plankton,conjecture,4,22,47,0,1,1,https://conjectures.claude.com/genome-gazing/40
+6,gene-editors,Short protein repeats may specify the DNA targets of some Dam-related methyltransferases in tailed phages,conjecture,4,11,82,0,1,0,https://conjectures.claude.com/genome-gazing/6
+7,gene-editors,CRISPR-like arrays in diverse microbes may capture whole foreign genes,conjecture,5,16,4,1,1,0,https://conjectures.claude.com/genome-gazing/7
+18,gene-editors,A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA,conjecture,4,23,49,1,1,0,https://conjectures.claude.com/genome-gazing/18
+21,gene-editors,Treble-clef zinc fingers of some bacterial genomic islands may read insertion sites segment by segment,conjecture,4,59,10,1,1,0,https://conjectures.claude.com/genome-gazing/21
+23,gene-editors,Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base per repeat,conjecture,4,49,3,1,0,0,https://conjectures.claude.com/genome-gazing/23
+31,gene-editors,A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites,finding,1,7,5,1,0,0,https://conjectures.claude.com/genome-gazing/31
+33,gene-editors,Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI,finding,3,7,16,1,0,0,https://conjectures.claude.com/genome-gazing/33
+37,gene-editors,"*Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes",conjecture,5,48,26,1,1,0,https://conjectures.claude.com/genome-gazing/37
+44,gene-editors,Long zinc-finger arrays in some giant viruses may direct fused nucleases to specific DNA sequences,conjecture,4,28,15,1,1,0,https://conjectures.claude.com/genome-gazing/44
+51,gene-editors,Some phage GIY-YIG nucleases may recognize DNA through a code of two bases per protein repeat,conjecture,4,61,9,1,1,0,https://conjectures.claude.com/genome-gazing/51
+53,gene-editors,"In some brown algae, an EsV-1-7 repeat protein may direct meiotic crossovers to specific DNA sequences",conjecture,4,10,24,1,1,0,https://conjectures.claude.com/genome-gazing/53
+56,gene-editors,Some bacterial proteins may recognize phage genes using tandem repeats that each match three codons,conjecture,4,26,4,1,1,0,https://conjectures.claude.com/genome-gazing/56
+58,gene-editors,Some archaea may splice Cas12f tracrRNA to crRNA much as they join tRNA exons,conjecture,4,4,14,0,1,0,https://conjectures.claude.com/genome-gazing/58
+59,gene-editors,Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon,conjecture,4,21,2,1,1,0,https://conjectures.claude.com/genome-gazing/59
+77,gene-editors,"Polintons, DNA viruses of a tunicate, may store antisense gene fragments in CRISPR-like arrays",conjecture,4,30,27,1,1,0,https://conjectures.claude.com/genome-gazing/77
+82,gene-editors,"Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others may target protein-coding DNA",conjecture,4,28,0,0,0,0,https://conjectures.claude.com/genome-gazing/82
+84,gene-editors,Hundreds of helical-repeat proteins may each specify one T-to-G change in a peat protist’s mitochondrial RNA,conjecture,4,14,32,0,1,0,https://conjectures.claude.com/genome-gazing/84
+87,gene-editors,An RNA-editing enzyme may have directed heritable mitochondrial DNA mutations in abaca and related bananas,conjecture,4,7,18,1,0,0,https://conjectures.claude.com/genome-gazing/87
+98,gene-editors,Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA,conjecture,4,33,339,1,1,0,https://conjectures.claude.com/genome-gazing/98
+105,gene-editors,A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes,conjecture,4,21,20,0,1,0,https://conjectures.claude.com/genome-gazing/105
+108,gene-editors,Some lake phages may encode part of a protein in CRISPR-like spacers copied from host chromosomes,conjecture,4,23,6,1,0,0,https://conjectures.claude.com/genome-gazing/108
+129,gene-editors,The plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site,conjecture,4,56,72,1,1,0,https://conjectures.claude.com/genome-gazing/129
+131,gene-editors,Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts,conjecture,4,13,37,1,1,0,https://conjectures.claude.com/genome-gazing/131
+133,gene-editors,Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats,conjecture,4,25,8,0,1,0,https://conjectures.claude.com/genome-gazing/133
+134,gene-editors,A green algal mobile element may target different DNA motifs depending on its last exon,conjecture,4,25,9,1,1,0,https://conjectures.claude.com/genome-gazing/134
+135,gene-editors,Some insect Helitron transposases may recognize their transposon’s 5′ end through a modular code,conjecture,4,39,39,1,1,0,https://conjectures.claude.com/genome-gazing/135
+140,gene-editors,Rare reverse transcriptase–Cas1 fusions lacking neighboring CRISPR arrays may insert whole genes between *dif*-like sites,conjecture,4,32,229,1,1,0,https://conjectures.claude.com/genome-gazing/140
+142,gene-editors,A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing,conjecture,4,39,28,1,1,0,https://conjectures.claude.com/genome-gazing/142
+155,gene-editors,The nuclear genomes of dinoflagellates may encode a native family of prokaryotic-type Argonautes,conjecture,4,10,2,1,0,0,https://conjectures.claude.com/genome-gazing/155
+168,gene-editors,"Restriction-like nucleases may cut DNA at short palindromes in sponge, sea anemone, and catshark samples",conjecture,4,6,29,0,1,0,https://conjectures.claude.com/genome-gazing/168
+172,gene-editors,A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation,conjecture,5,36,36,1,1,0,https://conjectures.claude.com/genome-gazing/172
+174,gene-editors,Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae,conjecture,4,24,67,1,1,0,https://conjectures.claude.com/genome-gazing/174
+178,gene-editors,Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences,conjecture,4,49,1,1,0,0,https://conjectures.claude.com/genome-gazing/178
+183,gene-editors,"CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets",conjecture,4,24,43,1,1,0,https://conjectures.claude.com/genome-gazing/183
+184,gene-editors,The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons,conjecture,4,14,40,1,1,0,https://conjectures.claude.com/genome-gazing/184
+189,gene-editors,CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein,conjecture,4,24,0,0,0,0,https://conjectures.claude.com/genome-gazing/189
+201,gene-editors,Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites,conjecture,4,19,77,1,1,0,https://conjectures.claude.com/genome-gazing/201
+218,gene-editors,Some Bacillota prophages may direct host type III CRISPR systems against lytic transcripts of related phages,conjecture,4,34,0,0,0,0,https://conjectures.claude.com/genome-gazing/218
+225,gene-editors,"Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays in flavobacteria",conjecture,4,30,20,1,1,0,https://conjectures.claude.com/genome-gazing/225
+228,gene-editors,A GIY-YIG nuclease with a sigma-54-like domain may promote length changes in bacterial simple sequence repeats,conjecture,4,52,2,1,0,0,https://conjectures.claude.com/genome-gazing/228
+230,gene-editors,Some IS1380 transposons may use their own RNA to guide a DDE transposase to tRNA genes,conjecture,4,43,2,1,0,0,https://conjectures.claude.com/genome-gazing/230
+231,gene-editors,A Y1 transposase may diversify cyanobacterial GUN4 sensor genes by triggering replacement of their 3′ ends,conjecture,4,41,19,1,0,0,https://conjectures.claude.com/genome-gazing/231
+234,gene-editors,Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes,conjecture,4,19,2,1,0,0,https://conjectures.claude.com/genome-gazing/234
+238,gene-editors,Some CRISPR-Cas13a systems may use an inherited guide to detect Phycocordibacterales bacteria by their ribosomal RNA,conjecture,4,26,3,1,0,0,https://conjectures.claude.com/genome-gazing/238
+243,gene-editors,Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2,conjecture,4,22,9,1,1,0,https://conjectures.claude.com/genome-gazing/243
+261,gene-editors,Hypervariable box C/D snoRNA-like guides may target mRNAs of strain-variable genes in two marine algae,conjecture,4,14,18,1,1,0,https://conjectures.claude.com/genome-gazing/261
+264,gene-editors,Phages may encode solitary restriction enzymes that target sites missing from their own genomes,conjecture,4,44,0,0,0,0,https://conjectures.claude.com/genome-gazing/264
+272,gene-editors,Some array-less mycobacterial CRISPR systems may encode a guide RNA that targets their own plasmids,conjecture,7,43,81,1,1,0,https://conjectures.claude.com/genome-gazing/272
+274,gene-editors,*Eremothecium* fungi may have domesticated the mobile-element nuclease Fanzor2 together with its guide RNA,conjecture,4,21,51,1,1,0,https://conjectures.claude.com/genome-gazing/274
+276,gene-editors,A third variable nucleotide may let some VIPR guide RNAs pair with DNA without gaps,conjecture,4,9,14,1,1,0,https://conjectures.claude.com/genome-gazing/276
+282,gene-editors,Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain,conjecture,4,55,0,0,0,0,https://conjectures.claude.com/genome-gazing/282
+283,gene-editors,"Nature has fused some Fanzors to nucleic acid-modifying enzymes, as labs do with Cas9",conjecture,5,18,36,1,1,0,https://conjectures.claude.com/genome-gazing/283
+284,gene-editors,Some archaeal relatives of the RNA-guided DNA nuclease TnpB may instead cleave their host’s tRNAs,conjecture,4,11,26,1,1,0,https://conjectures.claude.com/genome-gazing/284
+287,gene-editors,Unusually long CRISPR repeats in some bacteria may have a built-in tracrRNA for guiding Cas9,conjecture,4,19,13,0,1,0,https://conjectures.claude.com/genome-gazing/287
+301,gene-editors,Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes,conjecture,3,47,2,0,0,0,https://conjectures.claude.com/genome-gazing/301
+303,gene-editors,Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site,conjecture,4,42,38,1,0,0,https://conjectures.claude.com/genome-gazing/303
+318,gene-editors,A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers,conjecture,4,14,34,1,1,0,https://conjectures.claude.com/genome-gazing/318
+319,gene-editors,Some animal transposases may use a single α-helix to read both DNA turns of a nucleosome,conjecture,4,29,5,1,1,0,https://conjectures.claude.com/genome-gazing/319
+320,gene-editors,A small protein and its guide RNA may replace primase in some Bacteroidota mobile elements,conjecture,4,40,13,0,1,0,https://conjectures.claude.com/genome-gazing/320
+323,gene-editors,Some mobile elements of Desulfobulbales bacteria may be inserted by CRISPR-guided tyrosine recombinases,conjecture,4,36,20,1,1,0,https://conjectures.claude.com/genome-gazing/323
+4,genetic-codes,Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid,conjecture,4,35,23,0,1,1,https://conjectures.claude.com/genome-gazing/4
+5,genetic-codes,Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense strand,conjecture,4,10,30,0,1,0,https://conjectures.claude.com/genome-gazing/5
+11,genetic-codes,Some *Bacteroides* with a predicted defense cassette may bear an unidentified DNA modification at RGATCY sites,conjecture,4,25,16,0,1,0,https://conjectures.claude.com/genome-gazing/11
+20,genetic-codes,Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs,conjecture,4,14,22,0,1,1,https://conjectures.claude.com/genome-gazing/20
+27,genetic-codes,A wastewater phage may replace both adenine and thymine in its DNA with modified bases,conjecture,4,13,28,0,1,0,https://conjectures.claude.com/genome-gazing/27
+28,genetic-codes,"A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine",conjecture,4,39,24,0,1,0,https://conjectures.claude.com/genome-gazing/28
+29,genetic-codes,Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon,conjecture,4,17,31,0,1,0,https://conjectures.claude.com/genome-gazing/29
+30,genetic-codes,Mitochondria of two marine protists may encode most prolines with four-base codons,conjecture,4,29,14,1,1,0,https://conjectures.claude.com/genome-gazing/30
+42,genetic-codes,Some large phages may read the quadruplet CGGN as a single codon for leucine or glutamate,conjecture,4,24,41,0,1,1,https://conjectures.claude.com/genome-gazing/42
+43,genetic-codes,A natural glycine tRNA may read four-base codons in an order of gut bacteria,conjecture,3,5,16,1,0,0,https://conjectures.claude.com/genome-gazing/43
+48,genetic-codes,SR1 bacteria with a variant genetic code may carry genes that their bacterial hosts translate,conjecture,4,35,18,1,1,0,https://conjectures.claude.com/genome-gazing/48
+63,genetic-codes,Bacterial tRNAs with D loops exceeding 100 nucleotides may form a family encoded near extra synthetases,conjecture,4,50,1,1,0,0,https://conjectures.claude.com/genome-gazing/63
+66,genetic-codes,A fungal mitochondrial code may split normally synonymous codons AGU and AGC between serine and arginine,conjecture,3,34,14,0,1,0,https://conjectures.claude.com/genome-gazing/66
+67,genetic-codes,Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria,conjecture,4,18,27,0,1,0,https://conjectures.claude.com/genome-gazing/67
+72,genetic-codes,A natural tRNA encoded by soil viruses may decode five bases as one amino acid,conjecture,4,26,25,0,1,0,https://conjectures.claude.com/genome-gazing/72
+74,genetic-codes,Ribosomes of Symbiodiniaceae algae may translate some retrotransposons by stepping back one base at stop codons,conjecture,4,29,22,1,1,0,https://conjectures.claude.com/genome-gazing/74
+81,genetic-codes,A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11–20 stop codons,conjecture,4,20,34,1,1,0,https://conjectures.claude.com/genome-gazing/81
+86,genetic-codes,*Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nucleotide,conjecture,4,31,19,1,1,0,https://conjectures.claude.com/genome-gazing/86
+89,genetic-codes,"Normally synonymous codons UGU and UGC may encode cysteine and tryptophan, respectively, in pygmy woodlouse mitochondria",conjecture,4,19,20,1,1,0,https://conjectures.claude.com/genome-gazing/89
+90,genetic-codes,Some gut phages may use codon choice to space chemical marks along one DNA strand,conjecture,3,40,32,1,1,0,https://conjectures.claude.com/genome-gazing/90
+109,genetic-codes,Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins,conjecture,4,26,141,1,1,0,https://conjectures.claude.com/genome-gazing/109
+118,genetic-codes,Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon,conjecture,4,38,21,1,1,0,https://conjectures.claude.com/genome-gazing/118
+119,genetic-codes,DNA methylation in *Naegleria* amoebae may target gapped palindromes that span about one helical turn,conjecture,4,17,29,1,1,0,https://conjectures.claude.com/genome-gazing/119
+121,genetic-codes,The mitochondria of some parasitoid wasps may read CU as a two-base codon for threonine,conjecture,4,58,28,0,1,0,https://conjectures.claude.com/genome-gazing/121
+126,genetic-codes,Some tailed phages may modify specific DNA motifs using a radical SAM enzyme,conjecture,4,29,36,0,1,0,https://conjectures.claude.com/genome-gazing/126
+127,genetic-codes,The lysine codons AAA and AAG may specify different forms of lysine in some soil bacteria,conjecture,3,27,21,0,1,1,https://conjectures.claude.com/genome-gazing/127
+132,genetic-codes,Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine,conjecture,4,29,10,1,1,0,https://conjectures.claude.com/genome-gazing/132
+165,genetic-codes,Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs,conjecture,4,22,9,1,1,0,https://conjectures.claude.com/genome-gazing/165
+180,genetic-codes,The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria,conjecture,3,2,2,0,0,1,https://conjectures.claude.com/genome-gazing/180
+182,genetic-codes,A freshwater giant virus may use two genetic codes with mutually exclusive stop codons,conjecture,4,40,24,0,1,0,https://conjectures.claude.com/genome-gazing/182
+191,genetic-codes,Some inovirus-like phages may use their own tRNA to read a serine codon as glycine,conjecture,4,14,41,0,1,0,https://conjectures.claude.com/genome-gazing/191
+193,genetic-codes,A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine,conjecture,4,52,10,1,0,0,https://conjectures.claude.com/genome-gazing/193
+199,genetic-codes,Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate,conjecture,4,26,36,1,1,0,https://conjectures.claude.com/genome-gazing/199
+200,genetic-codes,Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin,conjecture,4,20,23,0,0,0,https://conjectures.claude.com/genome-gazing/200
+221,genetic-codes,Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages,conjecture,4,50,28,1,1,0,https://conjectures.claude.com/genome-gazing/221
+222,genetic-codes,Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria,conjecture,4,31,52,1,0,0,https://conjectures.claude.com/genome-gazing/222
+224,genetic-codes,Mitochondrial ribosomes of foraminifer-like protists may bypass up to about 50 unspliced inserts in one gene,conjecture,4,34,88,1,1,0,https://conjectures.claude.com/genome-gazing/224
+246,genetic-codes,An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA,conjecture,4,18,2,1,0,0,https://conjectures.claude.com/genome-gazing/246
+255,genetic-codes,Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA,conjecture,4,43,15,0,1,0,https://conjectures.claude.com/genome-gazing/255
+256,genetic-codes,A family of nuclear-encoded repeat proteins may help mealybug mitochondrial ribosomes translate across frameshift mutations,conjecture,4,23,35,1,1,0,https://conjectures.claude.com/genome-gazing/256
+265,genetic-codes,Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG,conjecture,4,33,20,0,0,1,https://conjectures.claude.com/genome-gazing/265
+280,genetic-codes,Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense,conjecture,4,28,249,1,0,0,https://conjectures.claude.com/genome-gazing/280
+291,genetic-codes,Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutamate,conjecture,4,14,14,1,1,0,https://conjectures.claude.com/genome-gazing/291
+302,genetic-codes,The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria,conjecture,4,38,21,0,0,1,https://conjectures.claude.com/genome-gazing/302
+8,genome-rearrangement,Lamprey antibody-producing cells may routinely lose heterozygosity from the antibody gene *VLRB* to the telomere,conjecture,3,65,16,1,1,0,https://conjectures.claude.com/genome-gazing/8
+9,genome-rearrangement,A mouse gut bacterium may vary a surface protein by accurately copying dozens of stored templates,conjecture,4,20,11,1,1,0,https://conjectures.claude.com/genome-gazing/9
+12,genome-rearrangement,A gut phage recombinase may shuffle nonidentical repeats within a gene,conjecture,4,36,220,1,1,0,https://conjectures.claude.com/genome-gazing/12
+15,genome-rearrangement,Some genes in the marine alga *Storeatula* may evolve by shuffling exons only one codon long,conjecture,4,22,18,1,1,0,https://conjectures.claude.com/genome-gazing/15
+19,genome-rearrangement,A freshwater myxobacterium may restore dozens of interrupted kinase genes by precisely excising DNA elements,conjecture,4,30,36,1,1,0,https://conjectures.claude.com/genome-gazing/19
+49,genome-rearrangement,Moth and butterfly chromosomes may be partly built by joining short fragments of other chromosomes,conjecture,4,25,46,1,1,0,https://conjectures.claude.com/genome-gazing/49
+50,genome-rearrangement,Sea cucumbers may expand their genome’s coding capacity by assembling diverse receptors through somatic transposition,conjecture,4,25,42,0,1,1,https://conjectures.claude.com/genome-gazing/50
+52,genome-rearrangement,Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon,conjecture,6,18,86,1,1,0,https://conjectures.claude.com/genome-gazing/52
+54,genome-rearrangement,Naidid worms may precisely excise DNA between direct repeats in nerve cells,conjecture,4,58,77,0,1,0,https://conjectures.claude.com/genome-gazing/54
+55,genome-rearrangement,Gar cells may switch expression between two CD2-family genes by somatic DNA inversion,conjecture,4,28,17,1,1,0,https://conjectures.claude.com/genome-gazing/55
+60,genome-rearrangement,Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells,conjecture,4,53,77,1,1,0,https://conjectures.claude.com/genome-gazing/60
+73,genome-rearrangement,Several tarsonemid mites may restore reading frames by excising short transposon-like elements from somatic DNA,conjecture,4,49,31,1,1,0,https://conjectures.claude.com/genome-gazing/73
+75,genome-rearrangement,Megabase chromosome segments may be ordered differently in haploid and somatic cells of the placozoan *Trichoplax*,conjecture,4,25,40,0,1,0,https://conjectures.claude.com/genome-gazing/75
+78,genome-rearrangement,Some giant phages may diversify a protein by copying stored DNA cassettes into its gene,conjecture,4,44,18,0,1,0,https://conjectures.claude.com/genome-gazing/78
+80,genome-rearrangement,A brook lamprey may somatically rebuild incomplete immunoglobulin V-type genes from donor segments,conjecture,4,23,47,1,1,0,https://conjectures.claude.com/genome-gazing/80
+94,genome-rearrangement,"Incomplete genes in a pencil urchin may yield CUB domains with a variable, aromatic-rich face",conjecture,4,17,32,1,1,0,https://conjectures.claude.com/genome-gazing/94
+95,genome-rearrangement,A diversity-generating retroelement in equid gut bacteria may rewrite entire peptide cores behind a conserved leader,conjecture,4,11,72,1,1,0,https://conjectures.claude.com/genome-gazing/95
+103,genome-rearrangement,"Some algae, protists, ferns, and conifers may have two additional SMC families that form a complex",conjecture,4,14,5,1,0,0,https://conjectures.claude.com/genome-gazing/103
+104,genome-rearrangement,Sea anemones may somatically assemble and diversify a split SRCR receptor gene using silent exon copies,conjecture,4,12,40,1,1,0,https://conjectures.claude.com/genome-gazing/104
+115,genome-rearrangement,"Ectocarpales brown seaweeds may shuffle receptor exons into new, heritable combinations at an intronic palindrome",conjecture,4,36,68,1,1,0,https://conjectures.claude.com/genome-gazing/115
+117,genome-rearrangement,Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases,conjecture,4,36,4,1,0,0,https://conjectures.claude.com/genome-gazing/117
+123,genome-rearrangement,Pigeon lice may excise giant Crypton transposons from somatic DNA but retain them in sperm,conjecture,4,41,8,1,1,0,https://conjectures.claude.com/genome-gazing/123
+125,genome-rearrangement,A marine ciliate may produce seasonal protein variants by shifting the boundaries of programmed DNA deletions,conjecture,4,24,16,0,1,0,https://conjectures.claude.com/genome-gazing/125
+128,genome-rearrangement,A reverse transcriptase in gut *Alistipes* bacteria may mutate surface-protein genes by recopying their 3′ ends,conjecture,4,30,10,0,1,0,https://conjectures.claude.com/genome-gazing/128
+151,genome-rearrangement,Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE,conjecture,4,30,25,1,1,0,https://conjectures.claude.com/genome-gazing/151
+153,genome-rearrangement,Hypermutation of untranscribed DNA may have depleted TA dinucleotides across two-fifths of a diatom genome,conjecture,4,44,8,1,1,0,https://conjectures.claude.com/genome-gazing/153
+164,genome-rearrangement,Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells,conjecture,4,52,63,0,1,0,https://conjectures.claude.com/genome-gazing/164
+177,genome-rearrangement,"Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium",conjecture,4,43,22,1,1,0,https://conjectures.claude.com/genome-gazing/177
+198,genome-rearrangement,Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases,conjecture,4,8,10,1,1,0,https://conjectures.claude.com/genome-gazing/198
+232,genome-rearrangement,Genomic imprinting may silence the maternal allele of dozens of genes in adult peanut leaves,conjecture,4,75,44,1,1,0,https://conjectures.claude.com/genome-gazing/232
+237,genome-rearrangement,Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*,conjecture,3,15,34,1,0,0,https://conjectures.claude.com/genome-gazing/237
+266,genome-rearrangement,Spacing between divergently transcribed bacterial genes may evolve preferentially by whole turns of the DNA helix,conjecture,4,15,2,1,0,0,https://conjectures.claude.com/genome-gazing/266
+296,genome-rearrangement,Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages,conjecture,4,43,20,1,0,0,https://conjectures.claude.com/genome-gazing/296
+34,mobile-dna,Animal genomes contain inteins that may move between DNA polymerase genes of Polinton transposons,finding,5,18,14,1,1,0,https://conjectures.claude.com/genome-gazing/34
+39,mobile-dna,Some Mucorales molds may inherit a giant-virus-derived genome split into hundreds of small extrachromosomal DNAs,conjecture,6,88,73,1,1,0,https://conjectures.claude.com/genome-gazing/39
+45,mobile-dna,Two proteins of some aquatic phages may pair residue by residue as long antiparallel strands,conjecture,4,25,11,0,1,0,https://conjectures.claude.com/genome-gazing/45
+68,mobile-dna,Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes,conjecture,4,26,12,0,1,0,https://conjectures.claude.com/genome-gazing/68
+110,mobile-dna,Some gut Clostridia may acquire genes from other bacteria by reverse transcribing whole mRNAs,conjecture,4,22,79,1,1,0,https://conjectures.claude.com/genome-gazing/110
+120,mobile-dna,Some uncultured DNA viruses may organize long stretches of their genomes in 7-bp steps,conjecture,4,64,23,0,1,0,https://conjectures.claude.com/genome-gazing/120
+138,mobile-dna,A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome,conjecture,4,10,58,1,1,0,https://conjectures.claude.com/genome-gazing/138
+141,mobile-dna,Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription,conjecture,3,29,33,1,1,0,https://conjectures.claude.com/genome-gazing/141
+146,mobile-dna,The sole DNA polymerase δ gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA,conjecture,4,14,57,1,1,0,https://conjectures.claude.com/genome-gazing/146
+158,mobile-dna,The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages,conjecture,4,19,19,1,1,0,https://conjectures.claude.com/genome-gazing/158
+192,mobile-dna,A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements,conjecture,4,4,13,1,1,0,https://conjectures.claude.com/genome-gazing/192
+204,mobile-dna,Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA,conjecture,4,32,53,1,1,0,https://conjectures.claude.com/genome-gazing/204
+206,mobile-dna,A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes,conjecture,4,25,25,1,1,0,https://conjectures.claude.com/genome-gazing/206
+212,mobile-dna,Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC,conjecture,4,24,53,1,1,0,https://conjectures.claude.com/genome-gazing/212
+216,mobile-dna,"Two lineages of sediment RNA viruses may infect Asgard archaea, previously linked only to DNA viruses",conjecture,4,31,25,1,1,0,https://conjectures.claude.com/genome-gazing/216
+239,mobile-dna,Some root bacteria may use T-DNAs tipped with telomere repeats to transform fungi in nature,conjecture,4,13,61,1,1,0,https://conjectures.claude.com/genome-gazing/239
+242,mobile-dna,"*Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase",conjecture,4,42,0,0,0,0,https://conjectures.claude.com/genome-gazing/242
+245,mobile-dna,Bacteria of many phyla may use an inherited phage terminase to transfer chromosomal fragments between cells,conjecture,4,70,8,0,1,0,https://conjectures.claude.com/genome-gazing/245
+247,mobile-dna,Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase,conjecture,4,30,17,1,1,0,https://conjectures.claude.com/genome-gazing/247
+254,mobile-dna,*Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system,conjecture,4,28,61,0,1,1,https://conjectures.claude.com/genome-gazing/254
+257,mobile-dna,Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers,conjecture,4,38,200,1,1,0,https://conjectures.claude.com/genome-gazing/257
+258,mobile-dna,Some algal RNA viruses may encode RNases that cut at trinucleotides their own genomes nearly lack,conjecture,4,44,52,1,1,0,https://conjectures.claude.com/genome-gazing/258
+262,mobile-dna,A single histone octamer may bridge the ends of Sola1 transposons through a split nucleosome-positioning sequence,conjecture,4,22,251,1,1,0,https://conjectures.claude.com/genome-gazing/262
+277,mobile-dna,Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments,conjecture,4,27,18,0,1,0,https://conjectures.claude.com/genome-gazing/277
+286,mobile-dna,Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones,conjecture,4,29,20,1,1,0,https://conjectures.claude.com/genome-gazing/286
+298,mobile-dna,"Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene",conjecture,4,27,9,0,1,0,https://conjectures.claude.com/genome-gazing/298
+300,mobile-dna,The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs,conjecture,4,19,20,0,1,0,https://conjectures.claude.com/genome-gazing/300
+305,mobile-dna,A retrocopy in paternally cloned ants may derive from maternal mRNA of another species,conjecture,3,7,102,1,1,0,https://conjectures.claude.com/genome-gazing/305
+307,mobile-dna,Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements,conjecture,4,11,20,0,1,0,https://conjectures.claude.com/genome-gazing/307
+313,mobile-dna,Thousands of protein families in some large T4-like phages may carry N-terminal head-targeting signals,conjecture,4,31,0,0,0,0,https://conjectures.claude.com/genome-gazing/313
+314,mobile-dna,Some bacteria may coat segments of their own chromosomes with homologs of archaeal rod-virus capsid proteins,conjecture,4,35,41,1,1,0,https://conjectures.claude.com/genome-gazing/314
+321,mobile-dna,Telomerase protein and RNA genes may travel together on mobile elements and help build host telomeres,conjecture,4,30,38,1,1,0,https://conjectures.claude.com/genome-gazing/321
+324,mobile-dna,*Tetraneura* aphids carry chromosomal cassettes whose RNA may enter the root cells of foxtail millet,conjecture,4,31,12,1,1,0,https://conjectures.claude.com/genome-gazing/324
+1,splicing,Some stalked ciliates may assemble codons by splicing arrays of tens to hundreds of 1- and 2-nucleotide exons,conjecture,4,23,17,0,1,0,https://conjectures.claude.com/genome-gazing/1
+2,splicing,Frameshifted chloroplast genes in some *Cladophora* algae may yield in-frame mRNAs that lack the inserted nucleotides,conjecture,4,43,128,0,1,0,https://conjectures.claude.com/genome-gazing/2
+10,splicing,Some soil protists may recode their mitochondrial RNA from U to G at hundreds of sites,conjecture,4,41,19,0,1,0,https://conjectures.claude.com/genome-gazing/10
+17,splicing,Paddle worms may trans-splice signal-peptide-like exons onto RNAs from genes on other chromosomes,conjecture,4,23,16,1,1,0,https://conjectures.claude.com/genome-gazing/17
+46,splicing,Trans-splicing may provide hundreds of unrelated proteins with signal peptides in acantharians or their symbionts,conjecture,4,48,23,0,1,0,https://conjectures.claude.com/genome-gazing/46
+57,splicing,"An uncultured kinetoplastid may insert guanosine or inosine, not just uridine, into its mitochondrial mRNAs",conjecture,4,13,31,0,1,0,https://conjectures.claude.com/genome-gazing/57
+69,splicing,The tRNA-splicing enzymes EndA and RtcB may also splice many mRNAs in Asgard archaea,conjecture,4,35,41,1,1,0,https://conjectures.claude.com/genome-gazing/69
+70,splicing,A sea-floor euglenid may edit cytidine to uridine at about 90 conserved positions in nuclear rRNA,conjecture,4,26,50,0,1,0,https://conjectures.claude.com/genome-gazing/70
+83,splicing,A prophage group I ribozyme lacking a 5′ exon may naturally circularize its downstream RNA,conjecture,4,33,17,0,1,1,https://conjectures.claude.com/genome-gazing/83
+85,splicing,RNA of some toti-like viruses may enter the nucleus and acquire host exons by trans-splicing,conjecture,4,30,65,0,1,0,https://conjectures.claude.com/genome-gazing/85
+88,splicing,"A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males",conjecture,4,25,71,1,1,0,https://conjectures.claude.com/genome-gazing/88
+92,splicing,Tandem arrays of one-codon exons may encode a variable segment in fungal proteins with the HET cell-death domain,conjecture,4,47,8,1,1,0,https://conjectures.claude.com/genome-gazing/92
+93,splicing,Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA,conjecture,4,14,21,0,1,0,https://conjectures.claude.com/genome-gazing/93
+97,splicing,Nicks or labile bases in template-strand DNA may mark RNA editing sites in *Filamoeba* mitochondria,conjecture,4,41,74,0,1,0,https://conjectures.claude.com/genome-gazing/97
+99,splicing,Nascent proteins of some dinoflagellates may influence which guanines are modified in their own mRNAs,conjecture,4,11,12,0,1,0,https://conjectures.claude.com/genome-gazing/99
+100,splicing,Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes,conjecture,4,21,38,0,1,0,https://conjectures.claude.com/genome-gazing/100
+101,splicing,The parasite *Toxoplasma gondii* may lower its minimum intron length for splicing in early oocysts,conjecture,4,23,67,1,1,0,https://conjectures.claude.com/genome-gazing/101
+113,splicing,The parasitic worm *Neoechinorhynchus agilis* may remove hairpin-forming introns from its mRNAs without the spliceosome,conjecture,4,43,81,1,1,0,https://conjectures.claude.com/genome-gazing/113
+114,splicing,A ciliate long noncoding RNA may donate a spliced leader and select some targets by base-pairing,conjecture,4,18,15,0,1,0,https://conjectures.claude.com/genome-gazing/114
+122,splicing,"Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns",conjecture,4,10,51,1,1,0,https://conjectures.claude.com/genome-gazing/122
+143,splicing,Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription,conjecture,4,34,31,1,1,0,https://conjectures.claude.com/genome-gazing/143
+144,splicing,Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes,conjecture,4,24,182,0,1,0,https://conjectures.claude.com/genome-gazing/144
+148,splicing,"In some termite guts, a flagellate’s mRNAs may be edited mainly at adenosines followed by uridine",conjecture,4,37,26,0,1,0,https://conjectures.claude.com/genome-gazing/148
+150,splicing,Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons,conjecture,4,30,158,1,1,0,https://conjectures.claude.com/genome-gazing/150
+157,splicing,A deaminase secreted by some *Colletotrichum* fungi may edit the mRNA of walnut and other hosts,conjecture,4,20,61,1,1,0,https://conjectures.claude.com/genome-gazing/157
+169,splicing,A herpesvirus of bichir fish may donate one exon to hundreds of host mRNAs by trans-splicing,conjecture,4,25,21,1,1,0,https://conjectures.claude.com/genome-gazing/169
+171,splicing,A deaminase from the fungal pathogen *Beauveria* may edit fat-body mRNAs in infected fruit flies,conjecture,4,35,20,1,1,0,https://conjectures.claude.com/genome-gazing/171
+175,splicing,Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing,conjecture,4,25,30,1,0,0,https://conjectures.claude.com/genome-gazing/175
+186,splicing,Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments,conjecture,4,5,125,1,1,0,https://conjectures.claude.com/genome-gazing/186
+187,splicing,A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites,conjecture,4,10,30,1,1,0,https://conjectures.claude.com/genome-gazing/187
+202,splicing,Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme,conjecture,4,19,65,1,1,0,https://conjectures.claude.com/genome-gazing/202
+213,splicing,Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs,conjecture,4,14,25,0,1,0,https://conjectures.claude.com/genome-gazing/213
+226,splicing,Some unlinked genes in a calcareous sponge may share 3′ coding exons by trans-splicing,conjecture,4,13,24,1,1,0,https://conjectures.claude.com/genome-gazing/226
+250,splicing,Collodarian radiolarians may use the reading frame to target inherited premature stop codons for RNA editing,conjecture,4,52,20,0,1,0,https://conjectures.claude.com/genome-gazing/250
+260,splicing,Some group II introns of Loki-type Asgard archaea may self-splice after a noncanonical 3′-terminal guanosine,conjecture,3,18,2,1,0,0,https://conjectures.claude.com/genome-gazing/260
+288,splicing,The tyrosine tRNA intron of some archaea may guide pseudouridylation of its own tRNA precursor,conjecture,4,19,78,1,0,0,https://conjectures.claude.com/genome-gazing/288
+297,splicing,Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes,conjecture,4,28,20,1,1,0,https://conjectures.claude.com/genome-gazing/297
+304,splicing,RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies,conjecture,4,39,97,1,0,0,https://conjectures.claude.com/genome-gazing/304
+306,splicing,Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues,conjecture,4,28,19,1,1,0,https://conjectures.claude.com/genome-gazing/306
+308,splicing,Some microbial RNAs from marine sediment may be densely deaminated at both cytidines and adenosines,conjecture,4,54,23,0,1,0,https://conjectures.claude.com/genome-gazing/308
+312,splicing,Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known,conjecture,4,41,41,0,1,0,https://conjectures.claude.com/genome-gazing/312
+316,splicing,A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus* host,conjecture,4,33,13,1,1,0,https://conjectures.claude.com/genome-gazing/316
+322,splicing,The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells,conjecture,4,14,15,1,0,0,https://conjectures.claude.com/genome-gazing/322

@@ -1,0 +1,4 @@
+genomes/
+*.zip
+*.fna
+__pycache__/
