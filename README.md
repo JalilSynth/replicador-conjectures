@@ -61,8 +61,19 @@ humanos (21), dogma central (3).
 | [65](conjeturas/c65) | Motivos RSEΦR repetidos en proteínas grandes de *Omnitrophales* | **Se reproduce exacta**: 33 copias en la proteína citada, 187 contra 14 en el resto del proteoma |
 | [178](conjeturas/c178) | Miles de proteínas se unen a palíndromos dentro de su propio gen | **Mixto** (único con pre-registro real): la selección se confirma, los genes RhuM llevan el palíndromo 80× más seguido que el resto y barajar codones sinónimos lo borra; la frecuencia del 82% no se reproduce (7.3% con definición estricta) |
 | [151](conjeturas/c151) | Algunas Patescibacteria replican sin *dnaE*, con una polimerasa de familia A | **Se reproduce** en Woykebacteria (24/24 sin *dnaE*, control 6.8%); **parcial** en Katanobacteria (86.8%), por un subgrupo que no puedo delimitar sin las asignaciones de GTDB |
+| [275](conjeturas/c275) | Una proteína U32 sustituiría un paso con oxígeno en la síntesis de esteroles | **No comprobable con perfiles públicos**: 46.4% contra 40.8% (1.14×) en vez de 68% contra 3%, porque la familia U32 está en el 42.5% de las bacterias sin ninguna ciclasa |
 
 Las cuatro llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
+
+## Un patrón que ya aparece tres veces
+
+En tres de las siete conjeturas revisadas el obstáculo no fue el resultado sino que **el
+método publicado no alcanza para reimplementarlo**: la corrección por hebra de la
+[177](conjeturas/c177), la definición de palíndromo de la [178](conjeturas/c178) y la
+definición del clado U32 y de las ciclasas de tipo esterol de la [275](conjeturas/c275).
+En los tres casos falta un dato pequeño y concreto —una convención, un umbral, un perfil—
+sin el cual el conteo no se puede repetir. Es la crítica más útil que se puede hacer desde
+fuera, y se arregla publicando esos datos, no rehaciendo los análisis.
 
 ## Reproducir
 
