@@ -1,0 +1,217 @@
+[
+ {
+  "acc": "GCA_017439305.1",
+  "contig": "JAFSJK010000010.1",
+  "ini": 146181,
+  "fin": 146272,
+  "tipo": "Sup",
+  "len_contig": 159948,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [],
+  "ricos_6kb": 2,
+  "ricos_6kb_det": [
+   [
+    165,
+    5,
+    0.358
+   ],
+   [
+    151,
+    5,
+    0.384
+   ]
+  ],
+  "genes_10kb": 21,
+  "UGA_10kb": 9,
+  "frac_UGA_10kb": 0.429,
+  "gc3_vecinos": 0.565,
+  "gc3_ricos": 0.371
+ },
+ {
+  "acc": "GCA_017443345.1",
+  "contig": "JAFSNR010000027.1",
+  "ini": 3057,
+  "fin": 3149,
+  "tipo": "Sup",
+  "len_contig": 111480,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [
+   "TCG"
+  ],
+  "ricos_6kb": 1,
+  "ricos_6kb_det": [
+   [
+    346,
+    14,
+    0.214
+   ]
+  ],
+  "genes_10kb": 15,
+  "UGA_10kb": 5,
+  "frac_UGA_10kb": 0.333,
+  "gc3_vecinos": 0.7,
+  "gc3_ricos": 0.214
+ },
+ {
+  "acc": "GCA_017534815.1",
+  "contig": "JAFXVS010000033.1",
+  "ini": 27048,
+  "fin": 27140,
+  "tipo": "Sup",
+  "len_contig": 33500,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [],
+  "ricos_6kb": 0,
+  "ricos_6kb_det": [],
+  "genes_10kb": 13,
+  "UGA_10kb": 3,
+  "frac_UGA_10kb": 0.231,
+  "gc3_vecinos": 0.669,
+  "gc3_ricos": null
+ },
+ {
+  "acc": "GCA_019163175.1",
+  "contig": "JAFLKN010000012.1",
+  "ini": 19451,
+  "fin": 19539,
+  "tipo": "Sup",
+  "len_contig": 183412,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [
+   "CCG",
+   "TCG"
+  ],
+  "ricos_6kb": 4,
+  "ricos_6kb_det": [
+   [
+    167,
+    6,
+    0.299
+   ],
+   [
+    209,
+    5,
+    0.392
+   ],
+   [
+    624,
+    19,
+    0.329
+   ],
+   [
+    720,
+    24,
+    0.331
+   ]
+  ],
+  "genes_10kb": 18,
+  "UGA_10kb": 2,
+  "frac_UGA_10kb": 0.111,
+  "gc3_vecinos": 0.446,
+  "gc3_ricos": 0.33
+ },
+ {
+  "acc": "GCA_027019175.1",
+  "contig": "JALUXB010000076.1",
+  "ini": 32221,
+  "fin": 32313,
+  "tipo": "Sup",
+  "len_contig": 33134,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [],
+  "ricos_6kb": 1,
+  "ricos_6kb_det": [
+   [
+    352,
+    14,
+    0.241
+   ]
+  ],
+  "genes_10kb": 8,
+  "UGA_10kb": 2,
+  "frac_UGA_10kb": 0.25,
+  "gc3_vecinos": 0.542,
+  "gc3_ricos": 0.241
+ },
+ {
+  "acc": "GCA_900315935.1",
+  "contig": "ONBB01000028.1",
+  "ini": 22868,
+  "fin": 22962,
+  "tipo": "Sup",
+  "len_contig": 47143,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [
+   "TCG",
+   "CCG"
+  ],
+  "ricos_6kb": 1,
+  "ricos_6kb_det": [
+   [
+    216,
+    7,
+    0.44
+   ]
+  ],
+  "genes_10kb": 17,
+  "UGA_10kb": 3,
+  "frac_UGA_10kb": 0.176,
+  "gc3_vecinos": 0.865,
+  "gc3_ricos": 0.44
+ },
+ {
+  "acc": "GCA_902788095.1",
+  "contig": "CADAIT010000027.1",
+  "ini": 3153,
+  "fin": 3245,
+  "tipo": "Sup",
+  "len_contig": 4208,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [
+   "TCG"
+  ],
+  "ricos_6kb": 0,
+  "ricos_6kb_det": [],
+  "genes_10kb": 6,
+  "UGA_10kb": 3,
+  "frac_UGA_10kb": 0.5,
+  "gc3_vecinos": 0.593,
+  "gc3_ricos": null
+ },
+ {
+  "acc": "GCA_905233285.1",
+  "contig": "CAJODY010000001.1",
+  "ini": 9344,
+  "fin": 9436,
+  "tipo": "Sup",
+  "len_contig": 181727,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [],
+  "ricos_6kb": 0,
+  "ricos_6kb_det": [],
+  "genes_10kb": 20,
+  "UGA_10kb": 5,
+  "frac_UGA_10kb": 0.25,
+  "gc3_vecinos": 0.598,
+  "gc3_ricos": null
+ },
+ {
+  "acc": "GCF_019551475.1",
+  "contig": "NZ_CP047159.1",
+  "ini": 2589260,
+  "fin": 2589351,
+  "tipo": "Sup",
+  "len_contig": 2730135,
+  "rnaseIII_1.5kb": 0,
+  "segundo_arnt": [
+   "TCG"
+  ],
+  "ricos_6kb": 0,
+  "ricos_6kb_det": [],
+  "genes_10kb": 16,
+  "UGA_10kb": 5,
+  "frac_UGA_10kb": 0.312,
+  "gc3_vecinos": 0.642,
+  "gc3_ricos": null
+ }
+]
