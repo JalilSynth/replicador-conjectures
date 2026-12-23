@@ -13,7 +13,11 @@ import pyrodigal, pyhmmer
 
 API = ('https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/accession/{acc}/download'
        '?include_annotation_type=GENOME_FASTA&filename=g.zip')
-FIC, DOMAIN = 'PF02661', 'PF20586'
+FIC, DOMAIN = 'PF02661', 'phmmer'
+# The amendment detects the beta-sheet domain by sequence search with the catalogue's own
+# representative (A0A849QMJ7, recovered from UniParc as UPI0019F53AFF) instead of a profile.
+DOMAIN_QUERY = os.environ.get('DOMAIN_QUERY', '')
+DOMAIN_EVALUE = 1e-5
 WINDOWS = (100, 200, 300)
 BOX = 10
 
@@ -56,10 +60,16 @@ def upstream(contig, gene, win):
 
 def load_hmms(d):
     out = {}
-    for acc in (FIC, DOMAIN):
-        with pyhmmer.plan7.HMMFile(os.path.join(d, acc + '.hmm')) as fh:
-            out[acc] = next(fh)
+    with pyhmmer.plan7.HMMFile(os.path.join(d, FIC + '.hmm')) as fh:
+        out[FIC] = next(fh)
     return out
+
+
+def domain_query():
+    """The 57-residue representative, as a digitized query for phmmer."""
+    seq = ''.join(l.strip() for l in open(DOMAIN_QUERY) if not l.startswith('>'))
+    return pyhmmer.easel.TextSequence(name=b'A0A849QMJ7', sequence=seq.upper()).digitize(
+        pyhmmer.easel.Alphabet.amino())
 
 
 def analyse(acc, hmms, outdir, seed=0):
@@ -103,6 +113,12 @@ def analyse(acc, hmms, outdir, seed=0):
             if h.included:
                 nm = h.name
                 found[pf].add(nm.decode() if isinstance(nm, bytes) else str(nm))
+    # the amended domain detector: phmmer with the published representative
+    for top in pyhmmer.phmmer([domain_query()], seqs):
+        for h in top:
+            if h.evalue <= DOMAIN_EVALUE:
+                nm = h.name
+                found[DOMAIN].add(nm.decode() if isinstance(nm, bytes) else str(nm))
 
     fic_with = [g for g in genes if g[2] in found[FIC] and g[2] in found[DOMAIN]]
     fic_without = [g for g in genes if g[2] in found[FIC] and g[2] not in found[DOMAIN]]
