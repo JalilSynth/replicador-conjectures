@@ -88,6 +88,19 @@ python3 conjeturas/c177/skew_fourfold.py <ensamblado.zip>
 Los genomas se bajan por accesión de la API de NCBI Datasets; no se versionan aquí.
 Cada script corre en segundos sobre CPU, sin GPU.
 
+## Nota sobre el historial
+
+El 23 de diciembre de 2026 se reescribió el historial de este repo **solo para corregir la
+autoría**: los 13 commits estaban firmados con un autor equivocado y llevaban líneas de
+coautoría que no correspondían. La reescritura cambió autor, committer y esas líneas, y nada
+más: el contenido de cada commit es idéntico y **las fechas originales se conservan**, que es
+lo que importa aquí, porque la prueba de que un criterio se escribió antes de su análisis es
+el orden de las fechas, no el identificador.
+
+Lo que sí se perdió: los identificadores de commit cambiaron, así que las citas de hashes
+que aparecen en los veredictos se actualizaron a los nuevos, y quien quiera comparar contra
+la versión anterior ya no puede. Queda dicho aquí para que nadie tenga que deducirlo.
+
 ## Licencia y créditos
 
 El código de este repo es mío. El texto y las figuras del catálogo son © Anthropic PBC y

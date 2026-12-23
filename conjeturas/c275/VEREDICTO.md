@@ -7,7 +7,7 @@ tienen ambas, y podría ser la enzima que falta.
 **Veredicto: no se puede comprobar con perfiles públicos. No es lo mismo que decir que sea
 falsa, y la diferencia es el resultado principal de esta ficha.**
 
-> Criterio pre-registrado en [CRITERIO.md](CRITERIO.md) (commit `82ea1f7`), anterior al
+> Criterio pre-registrado en [CRITERIO.md](CRITERIO.md) (commit `8085165`), anterior al
 > análisis. Ahí ya quedó escrito que esta era una versión más gruesa de la afirmación y
 > por qué.
 

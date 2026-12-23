@@ -8,7 +8,7 @@ del 77–89% al 2–9%.
 la frecuencia publicada NO se reproduce; la selección que la conjetura propone SÍ.** Las dos
 cosas salen del mismo conteo y conviene no confundirlas.
 
-> El criterio se subió en el commit `b63ef51`, anterior al del análisis. Esta es la primera
+> El criterio se subió en el commit `fbda814`, anterior al del análisis. Esta es la primera
 > conjetura del repo con pre-registro de verdad.
 
 ## Análisis principal, el pre-registrado

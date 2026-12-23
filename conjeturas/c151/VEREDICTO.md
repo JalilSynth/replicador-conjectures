@@ -8,8 +8,8 @@ detecta en ninguno de 23 genomas de Woykebacterales ni en 147 de 149 de Katanoba
 **Veredicto: se reproduce en Woykebacteria; parcial en Katanobacteria, y la razón del
 "parcial" es un subgrupo que no puedo delimitar, no un desacuerdo con el conteo.**
 
-> Criterio pre-registrado en [CRITERIO.md](CRITERIO.md) (commit `817bc15`) y
-> [ENMIENDA_CRITERIO.md](ENMIENDA_CRITERIO.md) (commit `e1996f5`), ambos anteriores al
+> Criterio pre-registrado en [CRITERIO.md](CRITERIO.md) (commit `4a54224`) y
+> [ENMIENDA_CRITERIO.md](ENMIENDA_CRITERIO.md) (commit `6e01353`), ambos anteriores al
 > análisis. La enmienda fue necesaria porque NCBI no reporta completitud de CheckM para
 > ninguno de estos 215 genomas.
 
