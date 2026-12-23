@@ -1,1 +1,9 @@
 pyrodigal>=3.7
+pyhmmer>=0.11
+
+# Solo para la conjetura 193: tRNAscan-SE 2.0.12 e Infernal 1.1.5, que no están en
+# PyPI. Se instalan desde bioconda sin cliente de conda:
+#   curl -LO https://conda.anaconda.org/bioconda/linux-64/trnascan-se-2.0.12-pl5321h7b50bb2_2.tar.bz2
+#   curl -LO https://conda.anaconda.org/bioconda/linux-64/infernal-1.1.5-pl5321h7b50bb2_4.tar.bz2
+#   tar xf *.tar.bz2 ; export PERL5LIB=$PWD/lib/tRNAscan-SE PATH=$PWD/bin:$PATH
+# y hay que sustituir las rutas de compilación en bin/tRNAscan-SE.conf por el PWD.
