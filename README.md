@@ -65,17 +65,19 @@ humanos (21), dogma central (3).
 | [176](conjeturas/c176) | Proteínas Fic de arqueas se unirían a su propio promotor por un dominio β | **No concluyente**: el dominio no es detectable con lo publicado (5 genes en 834 genomas). Sí se reproduce su propia nota al pie: los Fic sin dominio llevan cajas pareadas 2.7× más que genes al azar, pero solo en ventanas cortas |
 | [9](conjeturas/c9) | Una bacteria intestinal variaría una proteína de superficie copiando decenas de plantillas guardadas | **Se reproduce la parte estructural**: 130 plantillas en 61 agrupaciones (publicado 137 y 60), 98.5% con marco abierto, extremos compartidos de 12 nt, y una sola plantilla dentro de un gen de 6,845 aa con péptido señal y ancla de membrana. Las horquillas no: su definición la cumple el 52.7% del genoma al azar |
 
+| [193](conjeturas/c193) | Unos pocos genes de *Bacteroidota* leerían el codón de paro UGA como glicina | **Parcial**: el ARNt supresor está en los 9 genomas semilla y el modelo isotípico lo llama glicina en 7, pero el gen que define el locus no se identifica con perfiles públicos, el gen rico en UGA está cerca en 5 de 9 (ellos 18 de 20) y su prueba contra contaminación pone el listón en 4% cuando el fondo del hospedero es 27% |
 Las cuatro primeras llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
 
-## Un patrón que ya aparece cinco veces
+## Un patrón que ya aparece seis veces
 
-En cinco de las nueve conjeturas revisadas el obstáculo no fue el resultado sino que **el
+En seis de las diez conjeturas revisadas el obstáculo no fue el resultado sino que **el
 método publicado no alcanza para reimplementarlo**: la corrección por hebra de la
 [177](conjeturas/c177), la definición de palíndromo de la [178](conjeturas/c178), la
 definición del clado U32 y de las ciclasas de tipo esterol de la [275](conjeturas/c275),
 el perfil del dominio β y la ventana corriente arriba de la [176](conjeturas/c176), y la
-definición de horquilla y de sus controles de la [9](conjeturas/c9).
-En los cinco casos falta un dato pequeño y concreto —una convención, un umbral, un perfil,
+definición de horquilla y de sus controles de la [9](conjeturas/c9), y el gen tipo RNasa III
+que define el locus de la [193](conjeturas/c193).
+En los seis casos falta un dato pequeño y concreto —una convención, un umbral, un perfil,
 una longitud de ventana— sin el cual el conteo no se puede repetir. Es la crítica más útil que se puede hacer desde
 fuera, y se arregla publicando esos datos, no rehaciendo los análisis.
 
