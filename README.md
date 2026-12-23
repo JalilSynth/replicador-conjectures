@@ -60,6 +60,7 @@ humanos (21), dogma central (3).
 | [177](conjeturas/c177) | El sesgo GC escalona en arreglos de repetidos de una bacteria intestinal | **Parcial**: la dirección y el orden se reproducen, la magnitud sale cerca de la mitad |
 | [65](conjeturas/c65) | Motivos RSEΦR repetidos en proteínas grandes de *Omnitrophales* | **Se reproduce exacta**: 33 copias en la proteína citada, 187 contra 14 en el resto del proteoma |
 | [178](conjeturas/c178) | Miles de proteínas se unen a palíndromos dentro de su propio gen | **Mixto** (único con pre-registro real): la selección se confirma, los genes RhuM llevan el palíndromo 80× más seguido que el resto y barajar codones sinónimos lo borra; la frecuencia del 82% no se reproduce (7.3% con definición estricta) |
+| [151](conjeturas/c151) | Algunas Patescibacteria replican sin *dnaE*, con una polimerasa de familia A | **Se reproduce** en Woykebacteria (24/24 sin *dnaE*, control 6.8%); **parcial** en Katanobacteria (86.8%), por un subgrupo que no puedo delimitar sin las asignaciones de GTDB |
 
 Las cuatro llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
 
