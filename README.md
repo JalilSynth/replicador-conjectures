@@ -63,17 +63,19 @@ humanos (21), dogma central (3).
 | [151](conjeturas/c151) | Algunas Patescibacteria replican sin *dnaE*, con una polimerasa de familia A | **Se reproduce** en Woykebacteria (24/24 sin *dnaE*, control 6.8%); **parcial** en Katanobacteria (86.8%), por un subgrupo que no puedo delimitar sin las asignaciones de GTDB |
 | [275](conjeturas/c275) | Una proteína U32 sustituiría un paso con oxígeno en la síntesis de esteroles | **No comprobable con perfiles públicos**: 46.4% contra 40.8% (1.14×) en vez de 68% contra 3%, porque la familia U32 está en el 42.5% de las bacterias sin ninguna ciclasa |
 | [176](conjeturas/c176) | Proteínas Fic de arqueas se unirían a su propio promotor por un dominio β | **No concluyente**: el dominio no es detectable con lo publicado (5 genes en 834 genomas). Sí se reproduce su propia nota al pie: los Fic sin dominio llevan cajas pareadas 2.7× más que genes al azar, pero solo en ventanas cortas |
+| [9](conjeturas/c9) | Una bacteria intestinal variaría una proteína de superficie copiando decenas de plantillas guardadas | **Se reproduce la parte estructural**: 130 plantillas en 61 agrupaciones (publicado 137 y 60), 98.5% con marco abierto, extremos compartidos de 12 nt, y una sola plantilla dentro de un gen de 6,845 aa con péptido señal y ancla de membrana. Las horquillas no: su definición la cumple el 52.7% del genoma al azar |
 
-Las cuatro llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
+Las cuatro primeras llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
 
-## Un patrón que ya aparece tres veces
+## Un patrón que ya aparece cinco veces
 
-En cuatro de las ocho conjeturas revisadas el obstáculo no fue el resultado sino que **el
+En cinco de las nueve conjeturas revisadas el obstáculo no fue el resultado sino que **el
 método publicado no alcanza para reimplementarlo**: la corrección por hebra de la
 [177](conjeturas/c177), la definición de palíndromo de la [178](conjeturas/c178), la
-definición del clado U32 y de las ciclasas de tipo esterol de la [275](conjeturas/c275), y
-el perfil del dominio β y la ventana corriente arriba de la [176](conjeturas/c176).
-En los cuatro casos falta un dato pequeño y concreto —una convención, un umbral, un perfil,
+definición del clado U32 y de las ciclasas de tipo esterol de la [275](conjeturas/c275),
+el perfil del dominio β y la ventana corriente arriba de la [176](conjeturas/c176), y la
+definición de horquilla y de sus controles de la [9](conjeturas/c9).
+En los cinco casos falta un dato pequeño y concreto —una convención, un umbral, un perfil,
 una longitud de ventana— sin el cual el conteo no se puede repetir. Es la crítica más útil que se puede hacer desde
 fuera, y se arregla publicando esos datos, no rehaciendo los análisis.
 
