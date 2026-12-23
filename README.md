@@ -59,7 +59,7 @@ humanos (21), dogma central (3).
 | [153](conjeturas/c153) | Hipermutación agotó los TA en dos quintas partes del genoma de una diatomea | **Se reproduce**: 35.65% de ventanas contra 36% publicado, y los controles que agregué dan 0.00% |
 | [177](conjeturas/c177) | El sesgo GC escalona en arreglos de repetidos de una bacteria intestinal | **Parcial**: la dirección y el orden se reproducen, la magnitud sale cerca de la mitad |
 | [65](conjeturas/c65) | Motivos RSEΦR repetidos en proteínas grandes de *Omnitrophales* | **Se reproduce exacta**: 33 copias en la proteína citada, 187 contra 14 en el resto del proteoma |
-| [178](conjeturas/c178) | Miles de proteínas se unen a palíndromos dentro de su propio gen | **Ejemplo confirmado**, afirmación principal sin tocar: el único palíndromo en gen del cóntigo empieza en el codón 83, como se publicó |
+| [178](conjeturas/c178) | Miles de proteínas se unen a palíndromos dentro de su propio gen | **Mixto** (único con pre-registro real): la selección se confirma, los genes RhuM llevan el palíndromo 80× más seguido que el resto y barajar codones sinónimos lo borra; la frecuencia del 82% no se reproduce (7.3% con definición estricta) |
 
 Las cuatro llevan su criterio marcado como post hoc, por la regla 1 de aquí abajo.
 

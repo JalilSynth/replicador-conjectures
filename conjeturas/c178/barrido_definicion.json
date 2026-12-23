@@ -1,0 +1,98 @@
+[
+ {
+  "arm": 10,
+  "mismatches": 0,
+  "genes": 55,
+  "with_pal": 10,
+  "pct": 18.2,
+  "shuffled_pct": 0.4
+ },
+ {
+  "arm": 10,
+  "mismatches": 1,
+  "genes": 55,
+  "with_pal": 24,
+  "pct": 43.6,
+  "shuffled_pct": 11.6
+ },
+ {
+  "arm": 10,
+  "mismatches": 2,
+  "genes": 55,
+  "with_pal": 48,
+  "pct": 87.3,
+  "shuffled_pct": 69.1
+ },
+ {
+  "arm": 11,
+  "mismatches": 0,
+  "genes": 55,
+  "with_pal": 10,
+  "pct": 18.2,
+  "shuffled_pct": 0.4
+ },
+ {
+  "arm": 11,
+  "mismatches": 1,
+  "genes": 55,
+  "with_pal": 21,
+  "pct": 38.2,
+  "shuffled_pct": 5.8
+ },
+ {
+  "arm": 11,
+  "mismatches": 2,
+  "genes": 55,
+  "with_pal": 46,
+  "pct": 83.6,
+  "shuffled_pct": 39.3
+ },
+ {
+  "arm": 12,
+  "mismatches": 0,
+  "genes": 55,
+  "with_pal": 10,
+  "pct": 18.2,
+  "shuffled_pct": 0.0
+ },
+ {
+  "arm": 12,
+  "mismatches": 1,
+  "genes": 55,
+  "with_pal": 20,
+  "pct": 36.4,
+  "shuffled_pct": 1.5
+ },
+ {
+  "arm": 12,
+  "mismatches": 2,
+  "genes": 55,
+  "with_pal": 41,
+  "pct": 74.5,
+  "shuffled_pct": 16.0
+ },
+ {
+  "arm": 13,
+  "mismatches": 0,
+  "genes": 55,
+  "with_pal": 4,
+  "pct": 7.3,
+  "shuffled_pct": 0.0
+ },
+ {
+  "arm": 13,
+  "mismatches": 1,
+  "genes": 55,
+  "with_pal": 16,
+  "pct": 29.1,
+  "shuffled_pct": 0.7
+ },
+ {
+  "arm": 13,
+  "mismatches": 2,
+  "genes": 55,
+  "with_pal": 28,
+  "pct": 50.9,
+  "shuffled_pct": 7.6
+ }
+]
