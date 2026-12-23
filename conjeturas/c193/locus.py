@@ -3,10 +3,14 @@
 
 Criterio en conjeturas/c193/CRITERIO.md (commit bf6caa7, anterior a este codigo).
 """
+import os
+# Carpeta de trabajo con los datos descargados. Por omisión, la del script.
+WORKDIR = os.environ.get('REPL_WORK', os.path.dirname(os.path.abspath(__file__)))
+
 import collections, glob, json, os, re, sys
 import pyrodigal
 
-EX = '/home/user/work/c193/ex'
+EX = f'{WORKDIR}/c193/ex'
 COMP = str.maketrans('ACGTN', 'TGCAN')
 rc = lambda s: s.translate(COMP)[::-1]
 STOPS = ('TAA', 'TAG', 'TGA')
@@ -180,7 +184,7 @@ def main():
                 L['gc3_vecinos'] = sorted(g3)[len(g3)//2] if g3 else None
                 entry['loci'].append(L)
         report[acc] = entry
-    json.dump(report, open('/home/user/work/c193/reporte.json', 'w'), indent=1)
+    json.dump(report, open(f'{WORKDIR}/c193/reporte.json', 'w'), indent=1)
 
     print(f'{"ensamblado":18s} {"GC":>5s} {"genes":>6s} {"UGA-paro":>9s} {"ricos":>6s} {"loci UCA":>9s}')
     for acc, e in report.items():

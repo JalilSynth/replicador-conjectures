@@ -3,6 +3,10 @@
 
 Criterio en conjeturas/c9/CRITERIO.md (commit e238d99, anterior a este codigo).
 """
+import os
+# Carpeta de trabajo con los datos descargados. Por omisión, la del script.
+WORKDIR = os.environ.get('REPL_WORK', os.path.dirname(os.path.abspath(__file__)))
+
 import collections, json, sys
 
 K = 10
@@ -82,7 +86,7 @@ def main(fasta):
                     'len': j + K - i, 'seq': s[i:j + K],
                     'down': s[j + K:j + K + 200], 'up': s[max(0, i - 200):i]})
     json.dump({'kmer_a': best[0], 'kmer_b': best[1], 'units': out},
-              open('/home/user/work/c9/unidades.json', 'w'))
+              open(f'{WORKDIR}/c9/unidades.json', 'w'))
     print(f'unidades guardadas: {len(out)}')
     ls = sorted(u['len'] for u in out)
     print('largo mediano', ls[len(ls) // 2], 'min', ls[0], 'max', ls[-1])

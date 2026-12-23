@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """c9: predice genes, ubica el hueco y busca la transcriptasa inversa y bAvd."""
+import os
+# Carpeta de trabajo con los datos descargados. Por omisión, la del script.
+WORKDIR = os.environ.get('REPL_WORK', os.path.dirname(os.path.abspath(__file__)))
+
 import json, pyrodigal, pyhmmer
 from pyhmmer.easel import TextSequence, Alphabet
 
 g, k = {}, None
-for line in open('/home/user/work/c9/gen/mgbc.fna'):
+for line in open(f'{WORKDIR}/c9/gen/mgbc.fna'):
     if line[0] == '>': k = line[1:].split()[0]; g[k] = []
     else: g[k].append(line.strip().upper())
 g = {k: ''.join(v) for k, v in g.items()}
@@ -23,7 +27,7 @@ for c, s in g.items():
         seqs.append(TextSequence(name=f'{c}_{i}'.encode(), sequence=aa).digitize(abc))
 print('genes predichos:', sum(len(v) for v in genes.items().__iter__().__next__()[1] for _ in [0]) if False else sum(len(v) for v in genes.values()))
 
-U = json.load(open('/home/user/work/c9/unidades.json')); units = U['units']
+U = json.load(open(f'{WORKDIR}/c9/unidades.json')); units = U['units']
 # coordenadas en la hebra directa del contig
 lens = {c: len(s) for c, s in g.items()}
 locs = []
@@ -40,7 +44,7 @@ for c, a, b in locs:
 
 hmms = {}
 for pf in ('PF00078', 'PF22296'):
-    with pyhmmer.plan7.HMMFile(f'/home/user/work/pfam/{pf}.hmm') as f:
+    with pyhmmer.plan7.HMMFile(f'{WORKDIR}/pfam/{pf}.hmm') as f:
         hmms[pf] = f.read()
 print('\n-- transcriptasa inversa (PF00078) y bAvd-like (PF22296) --')
 hits_by = {}

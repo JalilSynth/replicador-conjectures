@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """c193: vecindad del locus del ARNt supresor en los 9 genomas semilla."""
+import os
+# Carpeta de trabajo con los datos descargados. Por omisión, la del script.
+WORKDIR = os.environ.get('REPL_WORK', os.path.dirname(os.path.abspath(__file__)))
+
 import collections, glob, json, os, statistics, sys
 import pyrodigal, pyhmmer
 from pyhmmer.easel import TextSequence, Alphabet
-sys.path.insert(0, '/home/user/work/c193/code')
+sys.path.insert(0, f'{WORKDIR}/c193/code')
 from locus import load_fna, uga_rich_frames, rc, STOPS
 
-EX = '/home/user/work/c193/ex'
-TR = '/home/user/work/c193/trna'
+EX = f'{WORKDIR}/c193/ex'
+TR = f'{WORKDIR}/c193/trna'
 abc = Alphabet.amino()
-with pyhmmer.plan7.HMMFile('/home/user/work/pfam/PF00636.hmm') as f:
+with pyhmmer.plan7.HMMFile(f'{WORKDIR}/pfam/PF00636.hmm') as f:
     HMM = f.read()
 
 def trnas(acc):
@@ -84,7 +88,7 @@ for fna in sorted(glob.glob(f'{EX}/*.fna')):
             'gc3_vecinos': round(statistics.median(gc3n), 3) if gc3n else None,
             'gc3_ricos': round(statistics.median([x['gc3'] for x in near]), 3) if near else None,
         })
-json.dump(rows, open('/home/user/work/c193/vecindad.json', 'w'), indent=1)
+json.dump(rows, open(f'{WORKDIR}/c193/vecindad.json', 'w'), indent=1)
 hdr = ('acc', 'tipo', 'rnaseIII_1.5kb', 'segundo_arnt', 'ricos_6kb', 'genes_10kb',
        'frac_UGA_10kb', 'gc3_vecinos', 'gc3_ricos')
 print('\t'.join(hdr))

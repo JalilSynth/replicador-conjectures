@@ -91,6 +91,10 @@ fuera, y se arregla publicando esos datos, no rehaciendo los análisis.
 pip install -r requirements.txt
 python3 conjeturas/c153/scar.py <ensamblado.zip>        # descargado de NCBI Datasets
 python3 conjeturas/c177/skew_fourfold.py <ensamblado.zip>
+
+# Los análisis de c9 y c193 leen varios archivos descargados de una carpeta de
+# trabajo. Por omisión usan la carpeta del propio script; para apuntar a otra:
+REPL_WORK=/ruta/a/mi/carpeta python3 conjeturas/c9/analisis.py
 ```
 
 Los genomas se bajan por accesión de la API de NCBI Datasets; no se versionan aquí.

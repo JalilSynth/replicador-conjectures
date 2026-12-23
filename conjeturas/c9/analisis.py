@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """c9: agrupaciones, extremos compartidos, marcos de lectura y horquillas."""
+import os
+# Carpeta de trabajo con los datos descargados. Por omisión, la del script.
+WORKDIR = os.environ.get('REPL_WORK', os.path.dirname(os.path.abspath(__file__)))
+
 import collections, json, random, sys
 
-U = json.load(open('/home/user/work/c9/unidades.json'))
+U = json.load(open(f'{WORKDIR}/c9/unidades.json'))
 units = U['units']
 N = len(units)
 print(f'unidades: {N}   extremos de arranque: {U["kmer_a"]} / {U["kmer_b"]}')
@@ -152,7 +156,7 @@ print(f'control (b) tramo aguas arriba: {upn}/{N} = {100*upn/N:.1f}%')
 
 seqs_g = {}
 k = None
-for line in open('/home/user/work/c9/gen/mgbc.fna'):
+for line in open(f'{WORKDIR}/c9/gen/mgbc.fna'):
     if line[0] == '>':
         k = line[1:].split()[0]
         seqs_g[k] = []
