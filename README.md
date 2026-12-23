@@ -10,6 +10,10 @@ Eso hace este repo: vuelve a contar, desde cero y con los datos públicos citado
 afirmaciones computacionales de las conjeturas, y publica el veredicto de cada una,
 incluidos los casos donde no se reproduce.
 
+**→ [INFORME.md](INFORME.md)**: el resumen de las diez conjeturas auditadas y el hallazgo
+transversal, que es que en seis de diez lo que detuvo la réplica no fue el resultado sino
+que el método publicado no alcanza para reimplementarlo.
+
 ## Cómo está organizado
 
 ```
